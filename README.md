@@ -1,5 +1,7 @@
 # dsh-idm-download
 
+[English](README.md) · [中文](README.zh-CN.md)
+
 A [DeepSeek Harness](https://github.com/deepseek-ai) (DSH) plugin that hands download tasks to **Internet Download Manager (IDM)** on Windows. It registers a model-callable tool `idm_download`; the plugin itself does not download anything — it launches `IDMan.exe` with the URL and IDM's documented command-line switches.
 
 ## Features
