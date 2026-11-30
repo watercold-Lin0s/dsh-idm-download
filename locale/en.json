@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IDM downloads",
+    "description": "Registers an idm_download tool that hands a file URL to Internet Download Manager (IDM) on this Windows machine. Supports a target directory, a file name, silent mode, queue-only adding, exit-after-success and hangup flags. IDM must already be installed; the plugin only launches IDMan.exe with the URL and does not download the file itself.",
+    "detail": "docs/DETAIL.md"
+  }
+}

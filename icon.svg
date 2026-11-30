@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="idmArrow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f7fc1"/>
+      <stop offset="1" stop-color="#1f5f96"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="7" width="4" height="11" rx="1" fill="url(#idmArrow)"/>
+  <polygon points="10,17 26,17 18,25" fill="url(#idmArrow)"/>
+  <path d="M8 27v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2" fill="none" stroke="#1f5f96" stroke-width="3" stroke-linecap="round"/>
+</svg>

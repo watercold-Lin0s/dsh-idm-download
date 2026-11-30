@@ -1,0 +1,4 @@
+- insert:
+    - id: idm-download
+      name: '@local/dsh-idm-download'
+      config: {}

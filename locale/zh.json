@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IDM 下载",
+    "description": "注册 idm_download 工具，把文件 URL 交给本机安装的 Internet Download Manager（IDM）下载。支持指定保存目录、文件名、静默模式、仅加入队列、下载完成后退出与挂断。需本机已安装 IDM；插件只负责用 URL 启动 IDMan.exe，自身不下载文件。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
