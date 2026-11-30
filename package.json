@@ -1,5 +1,5 @@
 {
-  "name": "@local/dsh-idm-download",
+  "name": "@watercold-lin0s/dsh-idm-download",
   "version": "1.0.0",
   "type": "module",
   "description": "Register model-callable tools that hand URLs to Internet Download Manager for accelerated downloading.",

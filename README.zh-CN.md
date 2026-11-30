@@ -24,7 +24,7 @@
 ```yaml
 - insert:
     - id: idm-download
-      name: '@local/dsh-idm-download'
+      name: '@watercold-lin0s/dsh-idm-download'
       config: {}
 ```
 
